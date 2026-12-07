@@ -1,0 +1,9 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input (synthetic group 2026-01 / North / Office: 3 rows, one returned)","Net sales 350, gross profit 140, margin 40.0%, return rate 33.3% (hand calculation: 200 + 150 sales, 120 + 90 cost, 1 of 3 returned)","Net sales 350, gross profit 140, margin 40.0%, return rate 33.3%",Pass,Test_Data rows 4-6 and group row 14
+T02,Missing / empty input (a month-region-category group that has no rows; and a group with only a returned row),Net sales 0 and margin N/A (no division error). Return rate N/A when there are no transactions,"No rows: net sales 0, margin N/A, return rate N/A. Only returned row: net sales 0, margin N/A, return rate 100%",Pass,Test_Data group rows 16 and 18
+T03,Constraint violation (quantity -2 breaks the rule quantity >= 1),"Row is marked valid_row = 0 and left out: net sales 0, margin N/A, no transactions counted",valid_row = 0; net sales 0; transactions 0; margin N/A,Pass,Test_Data row 9 and group row 17
+T04,Real data - net sales total (Analysis sheet vs a separate direct formula),Both totals are equal (444 non-returned valid rows),"Analysis 699,180.00 vs direct 699,180.00",Pass,Reconciliation rows 11-12
+T05,Real data - net sales vs Task 01 revenue total,"Net sales = 699,180 (revenue total in the Task 01 quality log)","Net sales 699,180 vs Task 01 699,180",Pass,Reconciliation row 13
+T06,"Real data - totals match by month, category, region and month x category",All four totals equal the Analysis total,"Month 699,180, category 699,180, region 699,180, matrix 699,180",Pass,Reconciliation rows 16-19
+T07,Real data - row counts reconcile,483 clean rows = 444 included + 39 returned + 0 invalid,483 = 444 + 39 + 0,Pass,Reconciliation rows 7-10
+T08,Real data - no error values in the Analysis table,0 error cells in Analysis D4:I83 (zero-denominator cases show N/A),0 error cells; 3 cells show N/A,Pass,Analysis sheet columns F and G
