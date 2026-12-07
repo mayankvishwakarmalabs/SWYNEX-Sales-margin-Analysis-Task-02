@@ -20,6 +20,9 @@ Synthetic practice data. Based on 483 clean rows from Task 01; 39 returned rows 
 | 2026-04 | 140,890 | 47,995.62 | 34.1% | 10.0% |
 | 2026-05 | 146,920 | 51,560.21 | 35.1% | 4.0% |
 
+![Sales by Month](https://github.com/mayankvishwakarmalabs/SWYNEX-Sales-margin-Analysis-Task-02/blob/main/photo_6104784025852516692_y.jpg)
+
+
 ## by Category
 | Category | Net sales | Gross profit | Margin | Return rate |
 |---|---|---|---|---|
@@ -27,6 +30,8 @@ Synthetic practice data. Based on 483 clean rows from Task 01; 39 returned rows 
 | Electronics | 180,580 | 64,139.99 | 35.5% | 10.1% |
 | Home | 190,450 | 68,606.18 | 36.0% | 6.4% |
 | Office | 172,420 | 58,465.05 | 33.9% | 6.0% |
+
+![Sales by category](https://github.com/mayankvishwakarmalabs/SWYNEX-Sales-margin-Analysis-Task-02/blob/main/photo_6104784025852516691_y.jpg)
 
 ## Limits
 These show what the numbers say, not why. There is no price, discount or customer data, and only 5 months of data, so the patterns are small-sample observations.
