@@ -1,7 +1,7 @@
 # Task 02 - Analyze Sales and Margins (Excel only)
 
 Data Analyst Internship (Swynex) - practice project. All data is **synthetic / fictional practice data**.
-Only Microsoft Excel was used (formulas only, no code or macros).
+Only Microsoft Excel use
 
 ## Files
 | File | What it is |
