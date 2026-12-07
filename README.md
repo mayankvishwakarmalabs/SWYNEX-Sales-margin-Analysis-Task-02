@@ -1,4 +1,4 @@
-# Task 02 - Analyze Sales and Margins (Excel only)
+# Task 02 - Analyze Sales and Margins 
 
 Data Analyst Internship (Swynex) Task-2
 Only Microsoft Excel use
