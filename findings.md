@@ -10,8 +10,7 @@ Synthetic practice data. Based on 483 clean rows from Task 01; 39 returned rows 
 6. The overall return rate was 8.1% (39 of 483 transactions). It was highest in 2026-02 (11.7%) and lowest in 2026-05 (4.0%).
 7. The category with the highest return rate was Electronics (10.1%).
 
-### Key table -
-## by Month
+### Key table - by Month
 | Month | Net sales | Gross profit | Margin | Return rate |
 |---|---|---|---|---|
 | 2026-01 | 122,380 | 43,818.59 | 35.8% | 8.3% |
