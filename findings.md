@@ -11,7 +11,7 @@ Synthetic practice data. Based on 483 clean rows from Task 01; 39 returned rows 
 7. The category with the highest return rate was Electronics (10.1%).
 
 ### Key table -
-## by month
+## by Month
 | Month | Net sales | Gross profit | Margin | Return rate |
 |---|---|---|---|---|
 | 2026-01 | 122,380 | 43,818.59 | 35.8% | 8.3% |
@@ -20,7 +20,7 @@ Synthetic practice data. Based on 483 clean rows from Task 01; 39 returned rows 
 | 2026-04 | 140,890 | 47,995.62 | 34.1% | 10.0% |
 | 2026-05 | 146,920 | 51,560.21 | 35.1% | 4.0% |
 
-## by category
+## by Category
 | Category | Net sales | Gross profit | Margin | Return rate |
 |---|---|---|---|---|
 | Accessories | 155,730 | 53,451.66 | 34.3% | 9.7% |
