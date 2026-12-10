@@ -31,6 +31,8 @@ Workbook sheets: README, Analysis, Summary, Month_x_Category, Findings, Reconcil
 | Gross margin | 35.0% |
 | Return rate | 8.1% (39 of 483) |
 
+![Sales by Month](https://github.com/mayankvishwakarmalabs/SWYNEX-Sales-margin-Analysis-Task-02/blob/main/photo_6104784025852516692_y.jpg)
+
 Row check: 525 raw - 25 duplicates - 17 quarantined = 483 clean = 444 included + 39 returned + 0 invalid.
 
 ## Formulas
